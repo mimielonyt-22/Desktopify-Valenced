@@ -1,19 +1,19 @@
 {
-	"format": 1,
-	"id": "com.example.js-plugin",
-	"name": "JS Plugin",
-	"description": "A JS-only example plugin without any native code.",
-	"author": "Your Name <643945264868098049> (https://discord.com \"Website\")",
-	"version": "1.0.0",
-	"dependencies": {
-		"valenced.api": {
-			"version": ">=1 <2"
-		},
-		"discord": {
-			"version": "*"
-		}
-	},
-	"dist": {
-		"script": "index.js"
-	}
+  "format": 1,
+  "id": "com.mimielonyt.desktopify",
+  "name": "Desktopify",
+  "description": "Bring Discord Desktop features to Mobile.",
+  "author": "MimielOnYT",
+  "version": "0.1.0",
+  "dependencies": {
+    "valenced.api": {
+      "version": ">=1 <2"
+    },
+    "discord": {
+      "version": "*"
+    }
+  },
+  "dist": {
+    "script": "index.js"
+  }
 }
